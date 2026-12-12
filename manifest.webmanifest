@@ -1,0 +1,30 @@
+{
+  "name": "Mazoty Mail",
+  "short_name": "Mazoty Mail",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#02505f",
+  "theme_color": "#02505f",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "./",
+  "scope": "./",
+  "description": "Mazoty Email — zakelijke e-mail op één plek",
+  "orientation": "any",
+  "categories": [
+    "business",
+    "productivity",
+    "communication"
+  ],
+  "prefer_related_applications": false
+}
